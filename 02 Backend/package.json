@@ -1,0 +1,10 @@
+{
+  "name": "studyspacefinder-backend",
+  "version": "1.0.0",
+  "description": "Simple Study Space Finder backend (Fundamental)",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test api.test.js"
+  }
+}
